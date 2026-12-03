@@ -1,0 +1,129 @@
+[
+  // jsmith mutliple failed attempts
+  {
+    "Username": "jsmith",
+    "Timestamp": "2024-06-01T10:15:30Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "jsmith",
+    "Timestamp": "2024-06-01T10:24:15Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "jsmith",
+    "Timestamp": "2024-06-01T10:34:51Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "jsmith",
+    "Timestamp": "2024-06-01T10:54:16Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": false
+  },
+
+  // admin multiple failed attempts and one suspicious successful attempt
+  {
+    "Username": "admin",
+    "Timestamp": "2024-06-01T10:24:15Z",
+    "IpAddress": "192.170.3.101",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "admin",
+    "Timestamp": "2024-06-01T10:25:05Z",
+    "IpAddress": "192.170.3.101",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "admin",
+    "Timestamp": "2024-06-01T10:27:58Z",
+    "IpAddress": "192.170.3.101",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "admin",
+    "Timestamp": "2024-06-01T10:28:15Z",
+    "IpAddress": "192.170.3.101",
+    "IsSuccessful": true
+  },
+
+  // Ip address floods with different usernames, success rates and timestamps to ensure te IP is all that flags
+  {
+    "Username": "adam",
+    "Timestamp": "2024-06-01T10:19:29Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "angel",
+    "Timestamp": "2024-06-01T10:25:30Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "jason",
+    "Timestamp": "2024-06-01T10:36:23Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "smile",
+    "Timestamp": "2024-06-01T10:40:20Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "smart",
+    "Timestamp": "2024-06-01T10:51:39Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "cole",
+    "Timestamp": "2024-06-01T10:58:33Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "drake",
+    "Timestamp": "2024-06-01T11:15:14Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "kendrick",
+    "Timestamp": "2024-06-01T10:19:32Z",
+    "IpAddress": "192.168.1.55",
+    "IsSuccessful": false
+  },
+
+  //Normal Baseline traffic
+  {
+    "Username": "user2",
+    "Timestamp": "2024-06-01T10:20:45Z",
+    "IpAddress": "172.16.0.1",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "blake",
+    "Timestamp": "2024-06-01T10:20:45Z",
+    "IpAddress": "10.0.0.11",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "johnson",
+    "Timestamp": "2024-06-01T10:20:45Z",
+    "IpAddress": "172.16.0.0",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "crusher2",
+    "Timestamp": "2024-06-01T10:20:45Z",
+    "IpAddress": "10.1.1.13",
+    "IsSuccessful": true
+  }
+]
