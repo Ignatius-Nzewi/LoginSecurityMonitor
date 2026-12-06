@@ -104,7 +104,7 @@ namespace LoginSecurityMonitor.Tests
             SecurityMonitorService service = new SecurityMonitorService();
             service.LoadData(tempfilePath);
 
-
+            
             List<LoginAttempt> userMatches = service.BinarySearchByUsername("adam");
             List<LoginAttempt> ipMatches = service.LinearSearchByIp("10.0.0.5");
 
