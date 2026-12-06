@@ -1,5 +1,4 @@
 [
-  // jsmith mutliple failed attempts
   {
     "Username": "jsmith",
     "Timestamp": "2024-06-01T10:15:30Z",
@@ -25,7 +24,6 @@
     "IsSuccessful": false
   },
 
-  // admin multiple failed attempts and one suspicious successful attempt
   {
     "Username": "admin",
     "Timestamp": "2024-06-01T10:24:15Z",
@@ -51,7 +49,6 @@
     "IsSuccessful": true
   },
 
-  // Ip address floods with different usernames, success rates and timestamps to ensure te IP is all that flags
   {
     "Username": "adam",
     "Timestamp": "2024-06-01T10:19:29Z",
@@ -101,7 +98,6 @@
     "IsSuccessful": false
   },
 
-  //Normal Baseline traffic
   {
     "Username": "user2",
     "Timestamp": "2024-06-01T10:20:45Z",

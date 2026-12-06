@@ -57,6 +57,7 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SecurityAlert.cs" />
+    <Compile Include="SecurityMonitorService.cs" />
     <Compile Include="SuspiciousSuccessRule.cs" />
   </ItemGroup>
   <ItemGroup>
